@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marseille WL - Serveur FiveM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Compteur de joueurs -->
+    <div class="player-counter" id="playerCounter">
+        <div class="player-counter-content">
+            <span class="player-icon">👥</span>
+            <span class="player-count" id="playerCount">-</span>
+            <span class="player-separator">/</span>
+            <span class="player-max" id="playerMax">128</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Marseille WL</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#legal" class="nav-link">Légal</a></li>
+                <li><a href="#illegal" class="nav-link">Illégal</a></li>
+                <li><a href="#boutique" class="nav-link">Boutique</a></li>
+                <li><a href="#patchnotes" class="nav-link">Patch Notes</a></li>
+            </ul>
+            <button class="chat-toggle" id="chatToggle">💬 Chat IA</button>
+        </div>
+    </nav>
+
+    <!-- Page Accueil -->
+    <section id="accueil" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Bienvenue sur Marseille WL</h1>
+                <p class="hero-subtitle">Serveur FiveM Roleplay Français - Whitelist</p>
+                <div class="hero-buttons">
+                    <a href="#boutique" class="btn btn-primary">Rejoindre le serveur</a>
+                    <a href="https://discord.gg/marseillewl" target="_blank" class="btn btn-secondary">Discord</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>À propos de Marseille WL</h2>
+                <p>Marseille WL est un serveur FiveM Roleplay français <strong>Whitelist</strong> offrant une expérience immersive dans la ville de Marseille. Rejoignez une communauté active et sélectionnée, et vivez des aventures uniques dans un environnement réaliste. L'accès au serveur nécessite une candidature et une validation par l'équipe d'administration.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏙️</div>
+                    <h3>Ville Immersive</h3>
+                    <p>Explorez Marseille avec des mappings personnalisés et une map optimisée</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <h3>Règlement Équilibré</h3>
+                    <p>Un système de règles clair pour le légal et l'illégal</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Communauté Active</h3>
+                    <p>Rejoignez une communauté de joueurs passionnés</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛒</div>
+                    <h3>Boutique</h3>
+                    <p>Personnalisez votre expérience avec notre boutique</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Équipe Marseille WL</h2>
+                
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Fondateurs</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>Baki ❄</h3>
+                        <p>Fondateur</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>LeD13</h3>
+                        <p>Fondateur</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Co-Fondateur</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>-𝕯𝖔𝖓𝖔 :c</h3>
+                        <p>Co-Fondateur</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Responsables</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>h</h3>
+                        <p>Responsable</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>MarK</h3>
+                        <p>Responsable</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Administrateurs</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>Shoto 天</h3>
+                        <p>Administrateur</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>Azaa ツ</h3>
+                        <p>Administrateur</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Gérants</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>G・Lazar Gualo</h3>
+                        <p>Gérant</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>G・Kemil</h3>
+                        <p>Gérant</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>G・Jaaaiy</h3>
+                        <p>Gérant</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Modérateurs</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>M・Samir</h3>
+                        <p>Modérateur</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>M・Raphael</h3>
+                        <p>Modérateur</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>M・Tony</h3>
+                        <p>Modérateur</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>M・Isak Fresh | Hako🍃</h3>
+                        <p>Modérateur</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>M・Saif Fresh</h3>
+                        <p>Modérateur</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Supports</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・𝓽𝓞𝓝𝓨 Logwood</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Manuel Ferrara (la détention)</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Louis</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Rachid Belaziz</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Pedro Reyes</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Yacine Atrar</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Kyllian Duman</h3>
+                        <p>Support</p>
+                    </div>
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>S・Djamel Reyes (la location)</h3>
+                        <p>Support</p>
+                    </div>
+                </div>
+
+                <h3 style="color: var(--french-red); margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem;">Douaniers</h3>
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <div class="founder-avatar">👤</div>
+                        <h3>-</h3>
+                        <p>Les personnes ayant les permissions en jeu seront notifiés ici</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Légal -->
+    <section id="legal" class="page">
+        <div class="container">
+            <h1 class="page-title">Règlement Légal</h1>
+            
+            <!-- Introduction -->
+            <div class="section">
+                <div class="rule-card" style="background: rgba(0, 38, 84, 0.2); border-left: 4px solid var(--french-blue);">
+                    <h2 style="color: var(--french-blue); margin-bottom: 1rem;">⚖️ Le Pôle Légal</h2>
+                    <p style="margin-bottom: 1rem; font-size: 1.1rem;">Dans le roleplay, l'aspect <strong>Légal</strong> joue un rôle essentiel pour garantir une expérience immersive pour tous les joueurs.</p>
+                    <p style="margin-bottom: 1rem;">Ce n'est pas uniquement les entreprises mais tout l'<strong>impact sur la vie civile</strong> du plateau de jeu.</p>
+                    <p style="margin-bottom: 0;">Vous pourrez retrouver ici par le biais des différentes sections tout ce que vous devez savoir afin de <strong>participer au mieux à la vie légale de Marseille WL</strong>.</p>
+                </div>
+            </div>
+
+            <!-- Système de Primes -->
+            <div class="rules-section">
+                <h2>💰 Système de Primes</h2>
+                <div class="rule-card">
+                    <p>Le patron est tenu de verser une prime aux employés selon les heures travaillées :</p>
+                    <ul style="margin-top: 1rem;">
+                        <li><strong>✅ 8 heures de travail :</strong> 1 000€</li>
+                        <li><strong>✅ 16 heures de travail :</strong> 2 000€</li>
+                        <li><strong>✅ 24 heures de travail :</strong> 3 000€</li>
+                    </ul>
+                    <div style="margin-top: 1.5rem; padding: 1rem; background: rgba(0, 38, 84, 0.2); border-left: 3px solid var(--french-blue); border-radius: 4px;">
+                        <p style="margin: 0;"><strong>🎯 Prime Bonus Soirée :</strong></p>
+                        <p style="margin-top: 0.5rem; margin-bottom: 0;">Nous avons ajouté la prime de <strong>500€ pour une heure par soir</strong> effectuée dans l'entreprise, soit <strong>3 500€ à la fin de la semaine</strong> pour ceux travaillant au sein de leur entreprise <strong>entre 20h & 01h du matin</strong>.</p>
+                    </div>
+                    <div style="margin-top: 1.5rem; padding: 0.8rem; background: rgba(239, 65, 53, 0.1); border-left: 3px solid var(--french-red); border-radius: 4px;">
+                        <p style="margin: 0; font-weight: 600;">⚠️ Important :</p>
+                        <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                            <li>Ces primes doivent être versées <strong>entre le dimanche et le mardi soir</strong>, sous peine de sanctions.</li>
+                            <li>Il n'y a <strong>plus de salaire à verser</strong>, il est versé toutes les 15 minutes lorsque les employés prennent leur service.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interdictions -->
+            <div class="rules-section">
+                <h2>🚫 Interdictions</h2>
+                
+                <div class="rule-card">
+                    <h3>Braquages en Service</h3>
+                    <ul>
+                        <li><strong>❌ Il est strictement interdit de braquer une personne en service :</strong>
+                            <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                                <li>À l'intérieur ou aux abords d'une entreprise</li>
+                                <li>En déplacement professionnel (ex : trajet entre entreprise et grossiste)</li>
+                            </ul>
+                        </li>
+                        <li style="margin-top: 1rem; padding: 0.8rem; background: rgba(239, 65, 53, 0.1); border-left: 3px solid var(--french-red); border-radius: 4px;">
+                            <strong>⚠️ Tout abus devra être signalé avec preuve vidéo (REC).</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rule-card">
+                    <h3>Utilisation des Entreprises</h3>
+                    <p style="margin-bottom: 1rem;"><strong>❌ Il est interdit de profiter d'une entreprise à des fins personnelles ou illégales</strong>, notamment :</p>
+                    
+                    <div style="margin-top: 1rem;">
+                        <h4 style="color: var(--french-white); margin-bottom: 0.5rem; font-size: 1.1rem;">🏠 Immobiliers :</h4>
+                        <ul style="margin-left: 1.5rem;">
+                            <li>Il est interdit de fouiller l'intérieur des habitations ne leur appartenant pas</li>
+                            <li>Il est interdit d'offrir des biens sauf permission du pôle légal de Marseille WL</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 1.5rem;">
+                        <h4 style="color: var(--french-white); margin-bottom: 0.5rem; font-size: 1.1rem;">🔧 Garagistes :</h4>
+                        <ul style="margin-left: 1.5rem;">
+                            <li>Interdiction de réparer à la va-vite sur la voie publique ou en pleine course-poursuite</li>
+                            <li>Il est interdit de vendre des kits de réparation aux personnes n'appartenant pas à l'entreprise</li>
+                            <li>Il est interdit d'effectuer des réparations à la volée sur le bord de la route si le véhicule n'est plus en état de marche</li>
+                            <li>Vous êtes dans l'obligation d'avoir un temps d'attente lorsqu'il y a une customisation du véhicule effectuée, soyez cohérent</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 1.5rem;">
+                        <h4 style="color: var(--french-white); margin-bottom: 0.5rem; font-size: 1.1rem;">🚗 Véhicules d'entreprise :</h4>
+                        <ul style="margin-left: 1.5rem;">
+                            <li>Seuls les véhicules dédiés doivent être utilisés pour les trajets vers les grossistes</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 1.5rem;">
+                        <h4 style="color: var(--french-white); margin-bottom: 0.5rem; font-size: 1.1rem;">🍽️ Restaurants :</h4>
+                        <ul style="margin-left: 1.5rem;">
+                            <li>Il est interdit de vendre plus de 10 menus / personnes hors contrat effectué auprès des avocats</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="rule-card">
+                    <h3>Limitation des Entreprises</h3>
+                    <p><strong>Un groupe illégal ne peut pas posséder plus de deux entreprises.</strong></p>
+                </div>
+            </div>
+
+            <!-- Prise de Service -->
+            <div class="rules-section">
+                <h2>📞 Prise de Service et Implication</h2>
+                <div class="rule-card">
+                    <p>Dès lors que vous prenez votre service (badgeuse et présence en jeu), vous devez :</p>
+                    <ul style="margin-top: 1rem;">
+                        <li><strong>Être apte à répondre aux appels clients</strong></li>
+                        <li><strong>Être disponible pour l'entreprise</strong> en cas de présence de clients à l'intérieur</li>
+                    </ul>
+                    <div style="margin-top: 1.5rem; padding: 0.8rem; background: rgba(239, 65, 53, 0.1); border-left: 3px solid var(--french-red); border-radius: 4px;">
+                        <p style="margin: 0;"><strong>⚠️ Le non-respect de cette règle peut entraîner une exclusion immédiate de l'entreprise.</strong></p>
+                    </div>
+                    <p style="margin-top: 1.5rem;"><strong>✅ Vous pouvez instaurer jusqu'à 20% de réduction</strong> pour vos employés au sein de votre entreprise.</p>
+                </div>
+            </div>
+
+            <!-- Activités & Événements -->
+            <div class="rules-section">
+                <h2>🎉 Activité & Événements</h2>
+                <div class="rule-card">
+                    <p><strong>Chaque entreprise doit organiser au minimum un événement RP par mois.</strong></p>
+                    <div style="margin-top: 1rem; padding: 0.8rem; background: rgba(0, 38, 84, 0.2); border-left: 3px solid var(--french-blue); border-radius: 4px;">
+                        <p style="margin: 0;"><strong>ℹ️ Note :</strong> Inaugurations et soirées à thème ne comptent pas comme des événements officiels.</p>
+                    </div>
+                    <p style="margin-top: 1rem;"><strong>💨 La chicha est exemptée de cette obligation</strong>, mais encouragée à dynamiser son activité via des initiatives RP régulières.</p>
+                </div>
+            </div>
+
+            <!-- Entreprises & Animation -->
+            <div class="rules-section">
+                <h2>🏢 Entreprises & Animation</h2>
+                <div class="rule-card">
+                    <p>Les entreprises sont encouragées à faire preuve de créativité :</p>
+                    <ul style="margin-top: 1rem;">
+                        <li><strong>Création d'événements</strong></li>
+                        <li><strong>Mise en place de promotions spéciales</strong></li>
+                        <li><strong>Utilisation des outils disponibles</strong> sur le serveur pour fidéliser les clients et animer leur activité</li>
+                    </ul>
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: linear-gradient(135deg, rgba(0, 38, 84, 0.3) 0%, rgba(239, 65, 53, 0.1) 100%); border-left: 4px solid var(--french-red); border-radius: 4px;">
+                        <p style="margin: 0; font-size: 1.1rem; font-weight: 600; color: var(--french-white);">
+                            💡 Souviens-toi : une entreprise légale est avant tout un acteur dynamique et cohérent de la vie en ville. Ton implication, ton sérieux et ta créativité sont la clé du succès de ta structure.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Illégal -->
+    <section id="illegal" class="page">
+        <div class="container">
+            <h1 class="page-title">Règlement Illégal</h1>
+            
+            <!-- Introduction -->
+            <div class="section">
+                <div class="rule-card" style="background: rgba(239, 65, 53, 0.1); border-left: 4px solid var(--french-red);">
+                    <h2 style="color: var(--french-red); margin-bottom: 1rem;">🎯 Le Pôle Illégal</h2>
+                    <p style="margin-bottom: 1rem; font-size: 1.1rem;">Dans le roleplay, l'aspect <strong>Illégal</strong> fait partie des vitrines d'un serveur (avec les factions Police), pour garantir une expérience immersive pour tous les joueurs.</p>
+                    <p style="margin-bottom: 1rem;">Il ne s'agit pas uniquement d'affrontements et de ventes de drogues mais également de <strong>trames sur le long terme</strong> pouvant façonner le plateau de jeu et le Lore tout entier du serveur.</p>
+                    <p style="margin-bottom: 0;">Les personnages illégaux ne sont pas que représentants de groupes mais bien des <strong>personnes à part entière</strong> ayant leur histoire et leur propre façon de réagir à chaque situation avec un début et une fin.</p>
+                    <p style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); font-weight: 600; color: var(--french-red);">En tant que joueur illégal, vous vous devez de jouer le long terme et avoir une façade légale afin de ne pas précipiter votre histoire et faire une escalade graduelle de la violence entre votre groupe et les rivaux afin d'apporter cohérence et situations rocambolesques aux joueurs vous rencontrant.</p>
+                </div>
+            </div>
+
+            <!-- Avertissement -->
+            <div class="rules-section">
+                <h2>📋 Règlement</h2>
+                <div class="rule-card">
+                    <ul>
+                        <li><strong>✅ Merci de lire attentivement le règlement</strong> afin de bien comprendre l'ensemble des règles en vigueur sur le plateau de jeu.</li>
+                        <li><strong>✅ N'hésitez pas à le partager avec vos membres</strong>, pour qu'eux aussi prennent connaissance des nouveautés et des modifications apportées.</li>
+                        <li><strong>✅ Pensez également à consulter régulièrement le règlement</strong>, afin de vous mettre à jour.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mentalité -->
+            <div class="rules-section">
+                <h2>🧠 Mentalité et Attentes</h2>
+                <div class="rule-card">
+                    <p>Le serveur <strong>Marseille WL</strong> se veut innovant en matière de roleplay illégal.</p>
+                    <p style="margin-top: 1rem;">Il met en avant la <strong>créativité des joueurs</strong> et la <strong>théâtralisation</strong>.</p>
+                    <p style="margin-top: 1rem; font-weight: 600; color: var(--french-red);">Objectif : Redécouvrir l'illégal.</p>
+                    <p style="margin-top: 1rem;">Vous êtes invités à créer des <strong>histoires personnelles et de groupe</strong> pour orienter votre rôle dans cette dynamique.</p>
+                </div>
+            </div>
+
+            <!-- Hiérarchie -->
+            <div class="rules-section">
+                <h2>🧱 Hiérarchie Illégal</h2>
+                <div class="rule-card">
+                    <h3>Ordre hiérarchique :</h3>
+                    <ol style="margin-left: 1.5rem; margin-top: 1rem;">
+                        <li><strong>Mafia/Game Master</strong></li>
+                        <li><strong>Quartier/Gitan</strong></li>
+                        <li><strong>Indépendant</strong></li>
+                    </ol>
+                    <div style="margin-top: 1.5rem; padding: 1rem; background: rgba(239, 65, 53, 0.1); border-left: 3px solid var(--french-red); border-radius: 4px;">
+                        <p style="margin: 0; font-weight: 600;">⚠️ Important :</p>
+                        <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                            <li>Cette hiérarchie implique un <strong>FEAR RP</strong> : vous devez passer par les groupes au-dessus de vous pour accéder à certaines ressources.</li>
+                            <li>Les conflits inter-branches sont autorisés si justifiés en RP.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fairplay -->
+            <div class="rules-section">
+                <h2>⚖️ Fairplay</h2>
+                <div class="rule-card">
+                    <ul>
+                        <li><strong>❌ Il est interdit de camper un QG</strong> d'un autre groupe ou du vôtre.</li>
+                        <li><strong>✅ Les laboratoires ne sont attaquables</strong> qu'entre groupes de même hiérarchie.</li>
+                        <li><strong>✅ Il est IMPORTANT de faire preuve de fair-play</strong> envers autrui (membres d'autres groupes, Services Publics, etc.).</li>
+                        <li><strong>✅ Le Fear RP doit être respecté</strong> entre chaque hiérarchie.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rappel Général -->
+            <div class="rules-section">
+                <h2>📜 Rappel Général</h2>
+                
+                <div class="rule-card">
+                    <h3>Interdictions Strictes</h3>
+                    <ul>
+                        <li><strong>❌ Il est interdit de braquer un joueur</strong> dans le but de lui faire retirer de l'argent.</li>
+                        <li><strong>❌ Il est interdit de braquer un joueur</strong> dans le but de lui prendre son arme.</li>
+                        <li><strong>❌ Il est interdit de faire appel à un service</strong> dans le but de le braquer.</li>
+                        <li><strong>❌ Il est interdit d'utiliser vos véhicules boutiques</strong> pour tout acte illégal.</li>
+                        <li><strong>❌ Il est interdit d'utiliser un pack Gunfight.</strong></li>
+                        <li><strong>❌ Il est interdit d'utiliser des logiciels externes</strong> pour obtenir un avantage (crosshair, triche).</li>
+                        <li><strong>❌ Interdiction de tirer sur les véhicules</strong> pour les faire exploser.</li>
+                        <li><strong>❌ Interdiction d'attaquer/défendre le laboratoire</strong> depuis des hauteurs.</li>
+                        <li><strong>❌ Interdiction de quitter la zone</strong> avant la fin des missions illégales (F2 → missions).</li>
+                        <li><strong>❌ Interdiction de vendre des armes</strong> à des civils non impliqués dans l'illégal.</li>
+                        <li><strong>❌ Interdiction de freeloot</strong> (voler les bijoux, argent, armes, munitions sans scène RP).</li>
+                        <li><strong>❌ Il est interdit de voler les véhicules de fonction</strong> sans but (Police, Pompier, etc.).</li>
+                        <li><strong>❌ Il est interdit d'utiliser un double vocal</strong> (Discord, TeamSpeak, etc.).</li>
+                        <li><strong>❌ Il est strictement interdit de freekill ou carkill.</strong></li>
+                    </ul>
+                </div>
+
+                <div class="rule-card">
+                    <h3>Prise d'Otage (PO)</h3>
+                    <ul>
+                        <li><strong>❌ Prendre en otage des FDO</strong> (forces de l'ordre) sauf exception :
+                            <ul style="margin-top: 0.5rem; margin-left: 1.5rem;">
+                                <li>Arrestation de lead</li>
+                                <li>Grosse scène</li>
+                                <li>Mec recherché</li>
+                                <li>Enquête très avancée sur le groupe</li>
+                            </ul>
+                        </li>
+                        <li style="margin-top: 1rem; padding: 0.8rem; background: rgba(239, 65, 53, 0.15); border-left: 3px solid var(--french-red); border-radius: 4px;">
+                            <strong>⚠️ PO POLICE = se mettre dans la tête que c'est presque la fin de projet</strong><br>
+                            Si PO POLICE non pertinente = jugement + prison (voir wipe)
+                        </li>
+                        <li style="margin-top: 1rem;"><strong>✅ Favoriser les PO civils</strong> avec une raison valable, si abus = jugement + prison + dédommagement au civil PO (évalué par le tribunal)</li>
+                    </ul>
+                </div>
+
+                <div class="rule-card">
+                    <h3>Horaires et Actions Illégales</h3>
+                    <ul>
+                        <li><strong>⚠️ Les actions illégales du style PO sont autorisées de 18H à 02H.</strong> (18H à 04H en vacances ou week-end)</li>
+                        <li><strong>✅ Favoriser le RP civils</strong> avant 18H et après 02H.</li>
+                    </ul>
+                </div>
+
+                <div class="rule-card">
+                    <h3>Respect et Comportement</h3>
+                    <ul>
+                        <li><strong>❌ Il est impératif de respecter le FEAR POLICE.</strong></li>
+                        <li><strong>❌ Il est impératif de faire attention aux insultes gratuites</strong> envers autrui. Tout débordement (harcèlement, toxicité) sera sanctionné immédiatement.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- No Fear -->
+            <div class="rules-section">
+                <h2>🔻 No Fear</h2>
+                <div class="rule-card" style="background: rgba(239, 65, 53, 0.1); border-left: 4px solid var(--french-red);">
+                    <ul>
+                        <li><strong>Le Fear se doit d'être respecté en toutes circonstances</strong> sinon vous êtes passible d'une mort RP.</li>
+                        <li><strong>En prise d'otage ou action similaire</strong>, si votre comportement le justifie, le groupe adverse peut vous tuer en RP.</li>
+                        <li><strong>En prise d'otage ou action similaire</strong>, si votre groupe ne se comporte pas correctement, le groupe adverse peut vous tuer en RP.</li>
+                        <li><strong>Vous pouvez donc perdre votre personnage à tout moment</strong>, sans dossier.</li>
+                        <li style="margin-top: 1rem; padding: 0.8rem; background: rgba(239, 65, 53, 0.15); border-left: 3px solid var(--french-red); border-radius: 4px;">
+                            <strong>⚠️ Bien entendu, tout abus sera sanctionné par l'équipe staff.</strong> Une insulte n'est pas une raison pour tuer (mort rp) quelqu'un. Vous devez demander dans votre salon pour tuer la personne (Discord Illégal)
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mort RP -->
+            <div class="rules-section">
+                <h2>💀 Mort RP</h2>
+                <div class="rule-card" style="background: rgba(239, 65, 53, 0.1); border-left: 4px solid var(--french-red);">
+                    <ul>
+                        <li><strong>En prise d'otage ou action similaire</strong>, si votre comportement le justifie, le groupe adverse peut vous infliger une mort RP.</li>
+                        <li><strong>Trop de blessures par balles</strong> dans un laps de temps peut vous infliger une mort RP par les SAMU.</li>
+                        <li><strong>Le Fear se doit d'être respecté</strong> en toutes circonstances sinon vous êtes passible d'une mort RP.</li>
+                        <li><strong>Le Lead de votre groupe</strong> peut appliquer une mort RP à ses membres sans dossier.</li>
+                        <li><strong>Si les staff illégaux constatent</strong> que votre personnage est sur beaucoup trop de GF alors vous pouvez être mort RP.</li>
+                    </ul>
+                    <div style="margin-top: 1.5rem; padding: 1rem; background: rgba(239, 65, 53, 0.2); border-left: 4px solid var(--french-red); border-radius: 4px;">
+                        <p style="margin: 0; font-weight: 700; color: var(--french-red);">📋 POUR FAIRE UNE DEMANDE DE MORT RP, IL FAUT SOUMETTRE UN DOSSIER SOLIDE AVEC TOUTES LES PREUVES ET RAISONS FONDÉES</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Répercussions RP -->
+            <div class="rules-section">
+                <h2>⚡ Répercussions RP</h2>
+                <div class="rule-card">
+                    <ul>
+                        <li><strong>L'échelle de la violence doit être respectée</strong> et ne doit pas être franchie trop rapidement.</li>
+                        <li><strong>Les répercussions doivent se dérouler sur le long terme</strong> afin de favoriser les interactions entre les groupes.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Retour QG -->
+            <div class="rules-section">
+                <h2>🏠 Retour QG</h2>
+                <div class="rule-card">
+                    <ul>
+                        <li><strong>Les retours QG sont interdits</strong> dès lors que vous vous faites poursuivre.</li>
+                        <li><strong>Le fait d'aller en zone safe</strong> pendant une poursuite ou de se rapprocher de la Police est proscrit.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Prise d'Otage - Tarifs -->
+            <div class="rules-section">
+                <h2>💰 Prise d'Otage - Tarifs</h2>
+                <div class="rule-card">
+                    <ul>
+                        <li><strong>Civil - Policier :</strong> 2 500€</li>
+                        <li><strong>Guetteur</strong> (Quartier ou autres) : 3 000€</li>
+                        <li><strong>Gérant</strong> (Quartier ou autres) : 5 000€</li>
+                        <li><strong>Lead Illégal</strong> (Quartier ou autres) : 10 000€</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Remerciements -->
+            <div class="rules-section">
+                <h2>🙏 Remerciements</h2>
+                <div class="rule-card" style="background: rgba(0, 38, 84, 0.2); border-left: 4px solid var(--french-blue);">
+                    <ul>
+                        <li><strong>Merci de bien prendre conscience de ce règlement.</strong></li>
+                        <li><strong>Toute règle non respectée sera sanctionnée</strong> (avertissements, voire wipe du projet si nécessaire).</li>
+                        <li><strong>N'hésitez pas à partager ce même règlement</strong> avec votre groupe afin qu'ils puissent, eux aussi, en prendre connaissance.</li>
+                    </ul>
+                    <p style="margin-top: 1.5rem; text-align: center; font-weight: 600; color: var(--french-red);">L'Équipe Marseille WL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Boutique -->
+    <section id="boutique" class="page">
+        <div class="container">
+            <h1 class="page-title">Boutique</h1>
+            
+            <div class="section">
+                <h2>🎲 Système de Tirage</h2>
+                <p style="margin-bottom: 2rem; font-size: 1.1rem;">Notre boutique fonctionne avec un système de tirage aléatoire pour les véhicules. Choisissez votre pack et tentez votre chance !</p>
+            </div>
+
+            <div class="shop-grid">
+                <div class="shop-item">
+                    <div class="shop-icon">🚗</div>
+                    <h3>Tirage Véhicule</h3>
+                    <p class="price">35€</p>
+                    <ul class="shop-features">
+                        <li>Tirage aléatoire véhicule</li>
+                        <li>Véhicule unique garanti</li>
+                        <li>Véhicule spécifique : +10€</li>
+                    </ul>
+                    <button class="btn btn-primary">Acheter</button>
+                </div>
+                <div class="shop-item">
+                    <div class="shop-icon">🚗</div>
+                    <h3>Tirage Véhicule Premium</h3>
+                    <p class="price">50€</p>
+                    <ul class="shop-features">
+                        <li>Tirage aléatoire véhicule</li>
+                        <li>Véhicule unique garanti</li>
+                        <li>Véhicule spécifique : +10€</li>
+                    </ul>
+                    <button class="btn btn-primary">Acheter</button>
+                </div>
+                <div class="shop-item">
+                    <div class="shop-icon">🚗</div>
+                    <h3>Tirage Véhicule Elite</h3>
+                    <p class="price">70€</p>
+                    <ul class="shop-features">
+                        <li>Tirage aléatoire véhicule</li>
+                        <li>Véhicule unique garanti</li>
+                        <li>Véhicule spécifique : +10€</li>
+                    </ul>
+                    <button class="btn btn-primary">Acheter</button>
+                </div>
+                <div class="shop-item">
+                    <div class="shop-icon">🛥️</div>
+                    <h3>Pack Bateau & Jet Ski</h3>
+                    <p class="price">65€</p>
+                    <ul class="shop-features">
+                        <li>Tirage aléatoire bateau</li>
+                        <li>Bateaux et jet ski uniquement</li>
+                        <li>Véhicule unique garanti</li>
+                    </ul>
+                    <button class="btn btn-primary">Acheter</button>
+                </div>
+            </div>
+
+            <div class="section" style="margin-top: 4rem;">
+                <div class="rule-card" style="background: rgba(239, 65, 53, 0.1); border-left: 4px solid var(--french-red);">
+                    <h3 style="color: var(--french-red); margin-bottom: 1rem;">🎁 Bonus Fidélité</h3>
+                    <p>Au <strong>5ᵉ tirage</strong>, le <strong>6ᵉ est offert</strong> ! Le bonus s'applique automatiquement.</p>
+                </div>
+            </div>
+
+            <div class="section" style="margin-top: 3rem;">
+                <h2>📜 Règlement de la Boutique</h2>
+                
+                <div class="rules-section">
+                    <h3>💳 Achats & Paiements</h3>
+                    <div class="rule-card">
+                        <ul>
+                            <li>Les paiements se font <strong>uniquement via PayPal en Ami ou Revolut</strong></li>
+                            <li>Tout paiement est <strong>définitif</strong> : aucun remboursement ne sera effectué</li>
+                            <li>En cas de problème technique, ouvrez un <strong>ticket</strong> avec votre <strong>preuve de paiement</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="rules-section">
+                    <h3>🎲 Tirages & Packs</h3>
+                    <div class="rule-card">
+                        <ul>
+                            <li>Les tirages à <strong>35€, 50€, et 70€</strong> concernent uniquement les <strong>voitures</strong></li>
+                            <li>Si vous souhaitez un véhicule en particulier selon le pack, rajouter <strong>10€</strong></li>
+                            <li>Le pack à <strong>65€ spécial bateau</strong> concerne uniquement les <strong>bateaux et jet ski</strong></li>
+                            <li>Le <strong>bonus fidélité</strong> s'applique automatiquement : au <strong>5ᵉ tirage, le 6ᵉ est offert</strong></li>
+                            <li>Les résultats des tirages sont <strong>aléatoires</strong> et <strong>non contestables</strong></li>
+                            <li>En cas de <strong>doublon</strong>, ouvrez un <strong>ticket</strong> pour obtenir un <strong>nouveau tirage</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="rules-section">
+                    <h3>⚖️ Conditions d'utilisation</h3>
+                    <div class="rule-card">
+                        <ul>
+                            <li>Tout achat est <strong>personnel et non transférable</strong></li>
+                            <li>La boutique se réserve le droit de <strong>modifier ou retirer un pack</strong> à tout moment</li>
+                            <li>En cas d'abus ou de non-respect du règlement serveur, les avantages obtenus peuvent être <strong>retirés sans compensation</strong></li>
+                            <li><strong style="color: var(--french-red);">Toute tentative de transfert de véhicule ou de vente contre de l'argent en jeu est interdit et passible d'un bannissement permanent !</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="rules-section">
+                    <h3>⚠️ Responsabilité</h3>
+                    <div class="rule-card">
+                        <ul>
+                            <li>L'équipe de la boutique <strong>n'est pas responsable</strong> en cas d'oubli, de mauvaise utilisation ou de perte volontaire des avantages</li>
+                            <li>En cas de <strong>bannissement en jeu</strong>, le fait d'avoir payé en boutique <strong>ne garantit pas une place définitive</strong> sur le serveur</li>
+                            <li>En achetant dans la boutique, vous <strong>acceptez automatiquement ce règlement</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="rule-card" style="background: rgba(239, 65, 53, 0.15); border-left: 4px solid var(--french-red); margin-top: 2rem;">
+                    <h3 style="color: var(--french-red);">🚫 Important</h3>
+                    <p><strong>Toute tentative de fraude (chargeback y compris) ou de litige PayPal entraînera un bannissement définitif du serveur et de la boutique.</strong></p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Comment Rejoindre le Serveur (Whitelist)</h2>
+                <div class="join-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Rejoignez le Discord</h3>
+                        <p>Rejoignez notre serveur Discord officiel pour accéder aux candidatures</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Postulez pour la Whitelist</h3>
+                        <p>Remplissez le formulaire de candidature disponible sur le Discord</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Attendez la Validation</h3>
+                        <p>L'équipe d'administration examine votre candidature sous 24-48h</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Connectez-vous</h3>
+                        <p>Une fois accepté, utilisez le lien de connexion fourni et chargez la map</p>
+                    </div>
+                </div>
+                <div class="whitelist-notice" style="background: var(--card-bg-solid); padding: 1.5rem; border-radius: 8px; margin-top: 2rem; border: 1px solid var(--border-color); text-align: center;">
+                    <h3 style="color: var(--french-red); margin-bottom: 1rem; font-weight: 600;">⚠️ Serveur Whitelist</h3>
+                    <p>Marseille WL est un serveur <strong>Whitelist</strong>, ce qui signifie que l'accès n'est pas libre. Vous devez obligatoirement postuler et être accepté avant de pouvoir rejoindre le serveur. Cela garantit une communauté de qualité et un roleplay de haut niveau.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Patch Notes -->
+    <section id="patchnotes" class="page">
+        <div class="container">
+            <h1 class="page-title">Patch Notes</h1>
+            
+            <div class="patch-notes">
+                <div class="patch-version">
+                    <h2>Patch Note - 19 Novembre 2025</h2>
+                    <div class="patch-content">
+                        <h3>🏙️ Mapping</h3>
+                        <ul>
+                            <li>Déplacement du commissariat au centre-ville</li>
+                        </ul>
+                        
+                        <h3>💼 Nouveaux Métiers</h3>
+                        <ul>
+                            <li>Ajout du nouveau job Agent Immobilier pour pousser l'immersion à fond</li>
+                        </ul>
+                        
+                        <h3>🔧 Technique</h3>
+                        <ul>
+                            <li>Problème du serveur privé résolu, le serveur est maintenant visible sur FiveM</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="patch-version">
+                    <h2>Patch Note - 13 Novembre 2025</h2>
+                    <div class="patch-content">
+                        <h3>⚖️ Légal</h3>
+                        <ul>
+                            <li>Chaque métier a maintenant une fin de service</li>
+                        </ul>
+                        
+                        <h3>🔫 Illégal</h3>
+                        <ul>
+                            <li>Déplacement du point de gofast</li>
+                            <li>Retrait des zones wifi "public" du scam pour n'en laisser qu'une seule principale</li>
+                            <li>Réduction de prix de vente des colis</li>
+                            <li>Réduction du prix de vente des objets de vol de sac</li>
+                            <li>Ajout du vendeur pour les objets volés dans les sacs</li>
+                            <li>L'item sera bien repris à la livraison du gofast</li>
+                        </ul>
+                        
+                        <h3>🎃 Halloween</h3>
+                        <ul>
+                            <li>Le PNJ a été retiré, plus possible de vendre les bonbons</li>
+                        </ul>
+                        
+                        <h3>🏙️ Mapping</h3>
+                        <ul>
+                            <li>Suite au déménagement du gofast, un nouveau garage a vu le jour</li>
+                        </ul>
+                        
+                        <h3>💻 Script</h3>
+                        <ul>
+                            <li>Ajout du système de photo, faites la commande /photo pour l'activer</li>
+                        </ul>
+                        
+                        <div style="margin-top: 2rem; padding: 1.5rem; background: rgba(239, 65, 53, 0.1); border-left: 3px solid var(--french-red); border-radius: 6px;">
+                            <p style="margin: 0; font-style: italic; color: var(--text-secondary);">
+                                <strong>Rappel important :</strong> L'illégal ne consiste pas uniquement à devenir le plus riche, et farmer ces activités. Dans l'idée, celles-ci doivent être secondaires avant de faire vivre votre groupe.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat IA -->
+    <div class="chat-container" id="chatContainer">
+        <div class="chat-header">
+            <h3>💬 Assistant IA - Marseille WL</h3>
+            <button class="chat-close" id="chatClose">×</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>Bonjour ! Je suis l'assistant IA de Marseille WL. Comment puis-je vous aider ?</p>
+                </div>
+            </div>
+        </div>
+        <div class="chat-input-container">
+            <input type="text" id="chatInput" placeholder="Posez votre question..." class="chat-input">
+            <button id="chatSend" class="chat-send">Envoyer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
